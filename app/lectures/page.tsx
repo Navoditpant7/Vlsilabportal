@@ -58,7 +58,7 @@ const dummyLectures: Lecture[] = [
     id: "7",
     title: "Standard Cell",
     description: "Master layout techniques with CSS Grid and Flexbox.",
-    videoUrl: "https://drive.google.com/drive/folders/1SAU-29gUFZwM3In-3NxhQEaJcuUD-BNf ",
+    videoUrl: "https://drive.google.com/drive/folders/1myI-hXsPT6IYXHUe8629nw88I09DbgHL ",
     
   },
   {
@@ -66,6 +66,20 @@ const dummyLectures: Lecture[] = [
     title: "Finfet lectures",
     description: "Master layout techniques with CSS Grid and Flexbox.",
     videoUrl: "https://drive.google.com/drive/folders/14QN2sJk9ZolxXNPYMohCSVUimeX9pYdh?usp=drive_link ",
+    
+  }, 
+  {
+    id: "9",
+    title: "Knowledge Sharing",
+    description: "Master layout techniques with CSS Grid and Flexbox.",
+    videoUrl: "https://drive.google.com/drive/folders/1Cpy3vhj9VeCTpUay86TdcRaqXGdQoJrr ",
+    
+  }, 
+  {
+    id: "10",
+    title: "Memory Compiler",
+    description: "Master layout techniques with CSS Grid and Flexbox.",
+    videoUrl: "https://drive.google.com/drive/folders/1t2A-XjUyDRMCNdgw37iy07Df0jpV93RD ",
     
   }, 
 ];
@@ -120,4 +134,5 @@ export default function LecturesPage() {
     </div>
   );
 }
+
 
