@@ -23,7 +23,7 @@ const dummyLectures: Lecture[] = [
     id: "2",
     title: "Layout",
     description: "Deep dive into closures, hoisting, and async programming.",
-    videoUrl: "https://drive.google.com/drive/folders/1t7Q9tyo-FUFQsH4oIMeUAa98qcPEO72j?usp=drive_link ",
+    videoUrl: "https://drive.google.com/drive/folders/1v1VWJ91Lg0Ec6QBl9NtibfAhKGb54cVY ",
     
   },
   {
@@ -120,3 +120,4 @@ export default function LecturesPage() {
     </div>
   );
 }
+
